@@ -20,4 +20,4 @@ Run the App
 
 Move project folder to htdocs (if using XAMPP)
 
-Visit http://localhost/Melodise-music/ in your browser
+Visit http://localhost/Melodise-music/browser

@@ -51,7 +51,7 @@ index.php
 
 home.php
 
-browse.php
+browse.php![](C:\Users\NSU Student\Downloads)
 
 playlist.php
 
